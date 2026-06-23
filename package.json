@@ -1,0 +1,56 @@
+{
+  "name": "offline-verification-lib",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cryptographic engine for offline SSI verification",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "import": "./src/index.ts",
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "test:coverage": "node --experimental-vm-modules node_modules/jest/bin/jest.js --coverage",
+    "dev": "tsx src/demo.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.6.2",
+  "devDependencies": {
+    "@jest/globals": "^30.4.1",
+    "@types/jest": "^30.0.0",
+    "@types/jest-environment-puppeteer": "^5.0.6",
+    "@types/node": "^25.9.1",
+    "@types/pako": "^2.0.4",
+    "@types/qrcode": "^1.5.6",
+    "jest": "^29.7.0",
+    "jest-puppeteer": "^11.0.0",
+    "jose": "^6.1.2",
+    "puppeteer": "^25.1.0",
+    "ts-jest": "^29.1.2",
+    "ts-node": "^10.9.2",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.0",
+    "@noble/hashes": "^2.0.0",
+    "@types/uuid": "^11.0.0",
+    "canonicalize": "^2.1.0",
+    "did-jwt": "^8.0.18",
+    "did-jwt-vc": "^4.0.16",
+    "did-resolver": "^4.1.0",
+    "ethers": "^6.15.0",
+    "ethr-did": "^3.0.38",
+    "ethr-did-resolver": "^11.0.5",
+    "pako": "^2.1.0",
+    "qrcode": "^1.5.4",
+    "tsx": "^4.21.0",
+    "uuid": "^13.0.0"
+  }
+}
